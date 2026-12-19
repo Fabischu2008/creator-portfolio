@@ -5,6 +5,7 @@ import { Services } from "@/components/services"
 import { About } from "@/components/about"
 import { Principles } from "@/components/principles"
 import { Proof } from "@/components/proof"
+import { Testimonials } from "@/components/testimonials"
 import { Questionnaire } from "@/components/questionnaire"
 import { FAQ } from "@/components/faq"
 import { Contact } from "@/components/contact"
@@ -26,6 +27,7 @@ export default function Home() {
         <About />
         <Principles />
         <Proof />
+        <Testimonials />
         <Questionnaire />
         <FAQ />
         <Contact />

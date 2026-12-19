@@ -3,6 +3,7 @@
 import { Button } from "@/components/ui/button"
 import { ArrowRight, ChevronDown } from "lucide-react"
 import { SectionLabel } from "@/components/section-label"
+import { GOOGLE_RATING, GOOGLE_REVIEWS_URL, Stars } from "@/components/testimonials"
 
 export function Hero() {
   const scrollTo = (id: string) => {
@@ -46,6 +47,18 @@ export function Hero() {
         <p className="mt-6 text-sm text-muted-foreground fade-in-up-delay-3">
           4 Fragen · 60 Sekunden · kostenlos & unverbindlich
         </p>
+
+        <a
+          href={GOOGLE_REVIEWS_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-3 inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors fade-in-up-delay-3"
+        >
+          <Stars className="h-3.5 w-3.5" />
+          <span>
+            {GOOGLE_RATING.value} bei Google · {GOOGLE_RATING.count} Bewertungen
+          </span>
+        </a>
       </div>
 
       <button
