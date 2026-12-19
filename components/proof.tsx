@@ -16,25 +16,15 @@ const adResults: AdResult[] = [
   {
     src: "/ergebnisse/google-ads-conversions.png",
     alt: "Google Ads Konto mit 56.434 Impressionen, 5.154 Klicks und 909 Conversions",
-    title: "909 Conversions aus einem Kampagnen-Zeitraum",
+    title: "909 Conversions bei 0,86 € pro Klick",
     period: "Dez. 2025 – Sept. 2026",
     stats: [
       { label: "Budget", value: "4.455 €" },
       { label: "Impressionen", value: "56.434" },
       { label: "Klicks", value: "5.154" },
-      { label: "Conversions", value: "909" },
-    ],
-  },
-  {
-    src: "/ergebnisse/google-ads-klickrate.png",
-    alt: "Google Ads Konto mit 9,13 % Klickrate und 0,86 € durchschnittlichem Klickpreis",
-    title: "9,13 % Klickrate bei 0,86 € pro Klick",
-    period: "Jan. 2026 – Sept. 2026",
-    stats: [
-      { label: "Budget", value: "4.455 €" },
-      { label: "Ø Klickpreis", value: "0,86 €" },
       { label: "Klickrate", value: "9,13 %" },
-      { label: "Klicks", value: "5.154" },
+      { label: "Ø Klickpreis", value: "0,86 €" },
+      { label: "Conversions", value: "909" },
     ],
   },
   {
@@ -113,7 +103,7 @@ export function Proof() {
           <h4 className="font-semibold text-lg">{result.title}</h4>
           <span className="text-sm text-muted-foreground">{result.period}</span>
         </div>
-        <dl className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+        <dl className="grid grid-cols-2 sm:grid-cols-3 gap-4">
           {result.stats.map((stat) => (
             <div key={stat.label}>
               <dt className="text-xs uppercase tracking-wider text-muted-foreground">

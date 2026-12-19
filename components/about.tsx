@@ -1,10 +1,11 @@
+import Link from "next/link"
 import { SectionLabel } from "@/components/section-label"
 import { Reveal } from "@/components/reveal"
 
 const stats = [
   { value: "10+", label: "Jahre Erfahrung im Web" },
-  { value: "100%", label: "Persönliche Betreuung" },
-  { value: "360°", label: "Von Website bis Marketing" },
+  { value: "909", label: "Conversions aus Google Ads" },
+  { value: "5,0 ★", label: "Bewertung bei Google" },
 ]
 
 export function About() {
@@ -36,7 +37,15 @@ export function About() {
                 die Marketing-Seite, die dafür sorgt, dass sie auch Kunden bringt.
               </p>
               <p>
-                Heute arbeite ich mit Unternehmen, die online wachsen wollen. Websites, Landingpages, Meta
+                Heute arbeite ich von Lohnsfeld bei{" "}
+                <Link href="/webdesign-kaiserslautern" className="underline underline-offset-4 hover:text-foreground">
+                  Kaiserslautern
+                </Link>{" "}
+                aus mit Unternehmen aus der Pfalz und ganz{" "}
+                <Link href="/online-marketing-rheinland-pfalz" className="underline underline-offset-4 hover:text-foreground">
+                  Rheinland-Pfalz
+                </Link>
+                , die online wachsen wollen. Websites, Landingpages, Meta
                 Ads, Social Media, SEO.{" "}
                 <span className="text-foreground font-medium">
                   Jedes Projekt betreue ich persönlich

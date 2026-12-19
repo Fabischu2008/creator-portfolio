@@ -20,7 +20,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const service = getServiceBySlug(slug)
   if (!service) return { title: "Leistung nicht gefunden" }
 
-  const title = `${service.seoTitle} | Schuck Digital`
+  // Markenzusatz nur, wenn der Titel dann nicht von Google abgeschnitten wird (~60 Zeichen).
+  const withBrand = `${service.seoTitle} | Schuck Digital`
+  const title = withBrand.length <= 62 ? withBrand : service.seoTitle
   const url = `/leistungen/${service.slug}`
 
   return {

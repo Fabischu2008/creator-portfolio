@@ -40,7 +40,7 @@ export const services: Service[] = [
     title: "Websites & Landingpages",
     shortDescription:
       "Conversion-optimierte Seiten, die Besucher in Anfragen verwandeln.",
-    seoTitle: "Website erstellen lassen",
+    seoTitle: "Website erstellen lassen in Kaiserslautern",
     seoDescription:
       "Professionelle Websites und Landingpages, die aus Besuchern Anfragen machen. Schnell, für Handys optimiert und auf Conversion ausgelegt — persönlich betreut.",
     heroSubtitle: "Deine Website ist dein bester Verkäufer — 24/7.",
@@ -87,7 +87,7 @@ export const services: Service[] = [
     title: "Meta & Google Ads",
     shortDescription:
       "Bezahlte Werbung auf Facebook, Instagram und Google — für messbare Anfragen.",
-    seoTitle: "Meta & Google Ads Betreuung",
+    seoTitle: "Google & Meta Ads Agentur Kaiserslautern",
     seoDescription:
       "Werbung auf Google, Facebook und Instagram, die messbare Anfragen bringt statt Budget zu verbrennen. Kampagnen-Aufbau, laufende Betreuung und Auswertung aus einer Hand.",
     heroSubtitle: "Die richtigen Menschen. Zur richtigen Zeit. Mit der richtigen Botschaft.",
@@ -142,7 +142,7 @@ export const services: Service[] = [
     title: "Social Media Betreuung",
     shortDescription:
       "Professioneller Auftritt, Content-Strategie und Community-Management.",
-    seoTitle: "Social Media Betreuung für Unternehmen",
+    seoTitle: "Social Media Betreuung Kaiserslautern",
     seoDescription:
       "Professioneller Auftritt auf Instagram und Facebook: Content-Strategie, Redaktionsplan und Community-Management. Sichtbar bleiben, ohne täglich selbst posten zu müssen.",
     heroSubtitle: "Sichtbar sein, wo deine Kunden sind.",
@@ -189,7 +189,7 @@ export const services: Service[] = [
     title: "SEO",
     shortDescription:
       "Search Engine Optimization — damit dich deine Kunden finden, bevor sie zur Konkurrenz gehen.",
-    seoTitle: "SEO Optimierung für mehr Sichtbarkeit",
+    seoTitle: "SEO Kaiserslautern – lokal bei Google gefunden werden",
     seoDescription:
       "Bei Google gefunden werden, wenn deine Kunden suchen. Technisches SEO, passende Inhalte und lokale Sichtbarkeit — nachhaltig aufgebaut statt teuer eingekauft.",
     heroSubtitle: "Gefunden werden, wenn es zählt.",
@@ -236,7 +236,7 @@ export const services: Service[] = [
     title: "Kundengewinnung & Umsatz",
     shortDescription:
       "Ganzheitliche Marketing-Strategien für mehr Anfragen und nachhaltiges Wachstum.",
-    seoTitle: "Kundengewinnung & Umsatzsteigerung",
+    seoTitle: "Kundengewinnung & Umsatzsteigerung für Unternehmen in RLP",
     seoDescription:
       "Systematisch mehr Anfragen statt Zufallstreffer: klare Strategie, die passenden Kanäle und messbare Ergebnisse für planbares Wachstum deines Unternehmens.",
     heroSubtitle: "Systematisch wachsen — nicht zufällig.",
@@ -283,7 +283,7 @@ export const services: Service[] = [
     title: "Digitale Präsenz",
     shortDescription:
       "Vom ersten Eindruck bis zum Abschluss — dein Unternehmen online überzeugen.",
-    seoTitle: "Digitale Präsenz aufbauen",
+    seoTitle: "Digitale Präsenz aufbauen – Kaiserslautern & Pfalz",
     seoDescription:
       "Vom ersten Eindruck bis zum Abschluss überzeugen: Website, Profile und Inhalte, die zusammenpassen, Vertrauen schaffen und dein Unternehmen online sichtbar machen.",
     heroSubtitle: "Online präsent sein, wo es zählt.",

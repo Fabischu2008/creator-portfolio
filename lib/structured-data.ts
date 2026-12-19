@@ -1,11 +1,10 @@
 import { LEGAL } from "@/lib/legal"
-import { SITE_URL } from "@/lib/site"
+import { GOOGLE_MAPS_URL, SITE_URL } from "@/lib/site"
 import { services } from "@/lib/services"
 
 /**
- * Strukturierte Daten für Google. Sie sind für Besucher unsichtbar und tragen
- * das lokale Signal, ohne dass die sichtbaren Texte auf eine Region festgelegt
- * werden — die Seite bleibt damit für eine spätere internationale Ausrichtung offen.
+ * Strukturierte Daten für Google. Tragen das lokale Signal (Sitz bei Kaiserslautern,
+ * Einzugsgebiet Pfalz / Rheinland-Pfalz) passend zu den sichtbaren Texten und Standortseiten.
  */
 export function buildBusinessSchema() {
   return {
@@ -17,7 +16,7 @@ export function buildBusinessSchema() {
     logo: `${SITE_URL}/apple-icon.png`,
     image: `${SITE_URL}/apple-icon.png`,
     description:
-      "Conversion-optimierte Websites, Landingpages, Meta & Google Ads, Social Media und SEO für Unternehmen, die online wachsen wollen.",
+      "Webdesign, Landingpages, Google & Meta Ads, Social Media und SEO aus Kaiserslautern für Unternehmen in Rheinland-Pfalz, die online wachsen wollen.",
     email: LEGAL.email,
     telephone: LEGAL.phone,
     address: {
@@ -36,11 +35,16 @@ export function buildBusinessSchema() {
     // schließt überregionale Anfragen aber nicht aus.
     areaServed: [
       { "@type": "City", name: "Kaiserslautern" },
+      { "@type": "AdministrativeArea", name: "Landkreis Kaiserslautern" },
+      { "@type": "AdministrativeArea", name: "Donnersbergkreis" },
+      { "@type": "AdministrativeArea", name: "Pfalz" },
       { "@type": "AdministrativeArea", name: "Rheinland-Pfalz" },
       { "@type": "Country", name: "Deutschland" },
     ],
     knowsLanguage: ["de", "en"],
-    sameAs: ["https://www.linkedin.com/in/fabian-schuck-20a56122b/"],
+    hasMap: GOOGLE_MAPS_URL,
+    priceRange: "€€",
+    sameAs: ["https://www.linkedin.com/in/fabian-schuck-20a56122b/", GOOGLE_MAPS_URL],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Leistungen",

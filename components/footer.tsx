@@ -2,6 +2,9 @@ import Link from "next/link"
 import { Linkedin, Mail, MessageCircle } from "lucide-react"
 import { services } from "@/lib/services"
 import { CONTACT_EMAIL, DEFAULT_WHATSAPP_MESSAGE, whatsappUrl } from "@/lib/contact"
+import { LEGAL } from "@/lib/legal"
+import { GOOGLE_MAPS_URL } from "@/lib/site"
+import { locations } from "@/lib/locations"
 
 const NAV_ITEMS = [
   { id: "about", label: "Über mich" },
@@ -21,8 +24,28 @@ export function Footer() {
           <div className="space-y-4">
             <h3 className="text-lg font-semibold">Schuck Digital</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Websites, Landingpages & Digital Marketing — conversion-optimiert und persönlich betreut.
+              Webdesign, Landingpages & Online-Marketing aus Kaiserslautern — conversion-optimiert und
+              persönlich betreut.
             </p>
+            <address className="not-italic text-sm text-muted-foreground leading-relaxed">
+              {LEGAL.businessName}
+              <br />
+              {LEGAL.street}
+              <br />
+              {LEGAL.zip} {LEGAL.city} (bei Kaiserslautern)
+              <br />
+              <a href={`tel:${LEGAL.phone.replace(/\s/g, "")}`} className="hover:text-foreground transition-colors">
+                {LEGAL.phone}
+              </a>
+            </address>
+            <a
+              href={GOOGLE_MAPS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block text-sm text-muted-foreground underline underline-offset-4 hover:text-foreground transition-colors"
+            >
+              Google-Profil · 5,0 ★
+            </a>
           </div>
 
           <div className="space-y-4">
@@ -43,6 +66,13 @@ export function Footer() {
                   Google Ads Audit · 249 €
                 </Link>
               </li>
+              {locations.map((location) => (
+                <li key={location.slug}>
+                  <Link href={`/${location.slug}`} className="hover:text-foreground transition-colors">
+                    {location.navLabel}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 

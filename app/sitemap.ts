@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next"
 import { services } from "@/lib/services"
 import { wissenArticles } from "@/lib/wissen"
 import { SITE_URL } from "@/lib/site"
+import { locations } from "@/lib/locations"
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date()
@@ -19,6 +20,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: "monthly" as const,
       priority: 0.8,
+    })),
+    // Standortseiten für die lokale Suche (Kaiserslautern, Rheinland-Pfalz).
+    ...locations.map((location) => ({
+      url: `${SITE_URL}/${location.slug}`,
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
     })),
     {
       url: `${SITE_URL}/google-ads-audit`,

@@ -13,14 +13,14 @@ const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono"
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Schuck Digital — Websites, Marketing & Wachstum",
+  title: "Webdesign & Online-Marketing Kaiserslautern | Schuck Digital",
   description:
-    "Conversion-optimierte Websites, Landingpages, Meta & Google Ads, Social Media und SEO. Mehr Kunden, mehr Umsatz — persönlich betreut von Fabian Schuck.",
+    "Webdesign, Google Ads, Social Media & SEO aus Kaiserslautern. Websites, die Kunden bringen – für Unternehmen in ganz Rheinland-Pfalz. Persönlich betreut.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Schuck Digital — Websites, Marketing & Wachstum",
+    title: "Webdesign & Online-Marketing Kaiserslautern | Schuck Digital",
     description:
-      "Conversion-optimierte Websites, Landingpages, Meta & Google Ads, Social Media und SEO. Mehr Kunden, mehr Umsatz — persönlich betreut von Fabian Schuck.",
+      "Webdesign, Google Ads, Social Media & SEO aus Kaiserslautern. Websites, die Kunden bringen – für Unternehmen in ganz Rheinland-Pfalz. Persönlich betreut.",
     url: "/",
     siteName: "Schuck Digital",
     locale: "de_DE",
@@ -36,9 +36,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Schuck Digital — Websites, Marketing & Wachstum",
+    title: "Webdesign & Online-Marketing Kaiserslautern | Schuck Digital",
     description:
-      "Conversion-optimierte Websites, Landingpages, Meta & Google Ads, Social Media und SEO. Mehr Kunden, mehr Umsatz — persönlich betreut von Fabian Schuck.",
+      "Webdesign, Google Ads, Social Media & SEO aus Kaiserslautern. Websites, die Kunden bringen – für Unternehmen in ganz Rheinland-Pfalz. Persönlich betreut.",
   },
   verification: {
     google: "HoQC-517IlT51TUErMJPqcs57gmdgQwJ5aoIVemb9qc",
