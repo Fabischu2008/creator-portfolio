@@ -85,8 +85,8 @@ const projects: Project[] = [
       "Landingpage für eine Privacy-Kryptowährung — komplexe Technik verständlich aufbereitet, mit klarem Weg zum Token.",
   },
   {
-    desktop: { src: "/projekte/master-defense-desktop.png", width: 1024, height: 603 },
-    mobile: { src: "/projekte/master-defense-mobile.png", width: 557, height: 1024 },
+    desktop: { src: "/projekte/master-defense-desktop.jpg", width: 1024, height: 539 },
+    mobile: { src: "/projekte/master-defense-mobile.jpg", width: 572, height: 1024 },
     alt: "Website von Master Defense Kaiserslautern auf Desktop und Smartphone",
     title: "Master Defense Kaiserslautern",
     description:
