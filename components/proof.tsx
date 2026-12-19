@@ -61,6 +61,14 @@ interface Project {
 
 const projects: Project[] = [
   {
+    desktop: { src: "/projekte/velutis-desktop.jpg", width: 1024, height: 576 },
+    mobile: { src: "/projekte/velutis-mobile.jpg", width: 572, height: 1024 },
+    alt: "Website von Velutis SHK auf Desktop und Smartphone",
+    title: "Velutis SHK",
+    description:
+      "Website für einen regionalen SHK-Fachbetrieb mit Fokus auf Wärmepumpen — mit Heizplaner, Förderinfos und direktem Weg zur kostenlosen Beratung.",
+  },
+  {
     desktop: { src: "/projekte/kallenbach-desktop.png", width: 1024, height: 577 },
     mobile: { src: "/projekte/kallenbach-mobile.png", width: 572, height: 1024 },
     alt: "Website von Daniel Kallenbach auf Desktop und Smartphone",
